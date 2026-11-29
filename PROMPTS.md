@@ -1,6 +1,6 @@
 # HelloDorm prototype v1: run guide and prompts
 
-_Written 2026-10-20 (Cowork consult). Folder: `C:\Users\ASUS\Downloads\Claude Workplace\Study\Entrepreneurship\4-my-files\prototype-a2\hellodorm\`. Files Claude Code reads: `SPEC.md` (what to build), `design-brief.md` (look), `prague-dorms.md` (stand locations)._
+_Written 2026-10-20 (Cowork consult). Folder: the owner's local `hellodorm` folder. Files Claude Code reads: `SPEC.md` (what to build), `design-brief.md` (look), `prague-dorms.md` (stand locations)._
 
 ## Step 0. Your 15 minutes before Claude Code (by hand, free)
 
@@ -18,7 +18,7 @@ _Written 2026-10-20 (Cowork consult). Folder: `C:\Users\ASUS\Downloads\Claude Wo
 **D. Start Claude Code in the hellodorm folder (not in Claude Workplace itself).**
 1. Press the Windows key, type `cmd`, press Enter. A black window (Command Prompt) opens.
 2. Copy this line exactly, including the quote marks, paste it into the black window (right-click pastes), press Enter:
-   `cd /d "C:\Users\ASUS\Downloads\Claude Workplace\Study\Entrepreneurship\4-my-files\prototype-a2\hellodorm"`
+   `cd /d "<path to your hellodorm folder>"`
 3. Check: the line before the blinking cursor now ends with `...\prototype-a2\hellodorm>`.
 4. Type `claude --chrome` and press Enter. Claude Code starts.
 5. If it asks "Do you trust the files in this folder?", choose Yes.
@@ -47,7 +47,7 @@ MUST MEET (assignment rules)
 - Mobile 390 px wide and laptop 1280 px both polished. Text contrast at least 4.5:1. Every icon has a word.
 
 DO NOT
-- Do not create, edit, move or delete any file outside this hellodorm folder. Do not touch C:\Users\ASUS\claude-practice. Do not delete anything; if a file must be replaced, keep the old one as name.old.
+- Do not create, edit, move or delete any file outside this hellodorm folder. Do not touch the claude-practice folder. Do not delete anything; if a file must be replaced, keep the old one as name.old.
 - Do not fetch from the internet except: the Firebase SDK, the font and icon libraries named in design-brief.md, free photos from Unsplash or Pexels (with credit lines), ntfy.sh, and looking up documentation.
 - No real payments, no real bank checks, no real people's names or phone numbers, no brand logos. Every payment or bank screen says it is a demo.
 - Do not publish, push to GitHub or create any online repository in this step.
